@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+
+  --color-ink: #383D42;
+  --color-muted: #616F78;
+  --color-brand: #19A5A5;
+}
+
